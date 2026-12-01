@@ -1,0 +1,89 @@
+{
+  "_nota": "Búsquedas que hace buscar_linkedin.py. LinkedIn (nov 2026) ignora el texto de 'location': el lugar lo da 'geoId' (Bogotá 102361989, Colombia 100876405, Latin America 91000011; 'location' queda solo como nombre). f_WT: 1=presencial, 2=remoto, 3=híbrido ('2' = solo remoto; si no incluye 1, se botan las presenciales mirando la tarjeta). Última semana siempre. 'empresas': se buscan primero ('data <empresa>' en Colombia, cualquier modalidad) y solo pasan ofertas de esa empresa. titulo_excluir: regex; si el título coincide, no se abre. titulo_debe_incluir: pedazos de regex buscados al inicio de palabra en el título (los de 3 letras o menos, como palabra completa).",
+  "busquedas": [
+    {
+      "keywords": "data scientist",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "f_WT": "2,3",
+      "geoId": "102361989"
+    },
+    {
+      "keywords": "científico de datos",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "f_WT": "2,3",
+      "geoId": "102361989"
+    },
+    {
+      "keywords": "data scientist",
+      "location": "Colombia",
+      "f_WT": "2",
+      "geoId": "100876405"
+    },
+    {
+      "keywords": "machine learning engineer",
+      "location": "Colombia",
+      "f_WT": "2",
+      "geoId": "100876405"
+    },
+    {
+      "keywords": "data scientist",
+      "location": "Latin America",
+      "f_WT": "2",
+      "geoId": "91000011"
+    }
+  ],
+  "empresas": [
+    "Mastercard",
+    "Visa",
+    "Rappi",
+    "Mercado Libre",
+    "Amazon",
+    "Ecopetrol",
+    "Bancolombia",
+    "Postobón",
+    "Coca-Cola",
+    "Avianca",
+    "NVIDIA",
+    "McKinsey",
+    "BCG"
+  ],
+  "titulo_excluir": [
+    "data engineer",
+    "ingenier[oa] de datos",
+    "data architect",
+    "arquitect",
+    "database",
+    "\\bdba\\b",
+    "label(ing|er)",
+    "data center",
+    "banco de talento",
+    "talent (pool|community)",
+    "editorial",
+    "reviewer",
+    "data entry",
+    "reporting specialist",
+    "\\bhr\\b",
+    "life sciences",
+    "intern(ship)?s?\\b",
+    "pr[aá]ctica"
+  ],
+  "titulo_debe_incluir": [
+    "data",
+    "datos",
+    "scien",
+    "cient[ií]f",
+    "machine learning",
+    "ml",
+    "ia",
+    "ai",
+    "inteligencia artificial",
+    "artificial intelligence",
+    "analytics",
+    "anal[ií]tica",
+    "deep learning",
+    "nlp",
+    "llm"
+  ],
+  "max_ofertas_por_corrida": 30,
+  "paginas_por_busqueda": 2
+}

@@ -1,0 +1,7 @@
+{
+  "email": "tu_correo@gmail.com",
+  "contacto": ["Ciudad, País", "+57 300 000 0000", "tu_correo@gmail.com"],
+  "clientes_confidenciales": ["Cliente A", "Cliente B"],
+  "salario_minimo": "$X M COP",
+  "salario_objetivo": "$Y M"
+}

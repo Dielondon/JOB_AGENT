@@ -1,0 +1,34 @@
+# Secretos
+.env
+credentials.json
+token.json
+config_privada.json
+
+# Sesiones del navegador (cookies de LinkedIn y portales)
+perfil_navegador/
+
+# Datos personales y resultados de cada corrida
+base de cv*.docx
+respuestas.json
+perfil_workday_*.json
+aplicaciones.xlsx
+evaluaciones.json
+resultado_*.json
+vistos_linkedin.json
+campos_ultimo_formulario.json
+cvs/
+logs/
+respaldo_*/
+useless/
+prueba_*
+*.png
+*.pdf
+
+# Documentación interna (la versión pública es README.md)
+CLAUDE.md
+
+# Python / editor
+.venv/
+__pycache__/
+*.pyc
+.vscode/
